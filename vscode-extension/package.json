@@ -83,7 +83,7 @@
         }
     },
     "dependencies": {
-        "@modelcontextprotocol/sdk": "^1.18.1"
+        "@modelcontextprotocol/sdk": "^1.26.0"
     },
     "description": "VS Code extension that connects to the System MCP Windows server to control cursor, windows, UIA, and screenshots.",
     "devDependencies": {
